@@ -1,0 +1,8 @@
+name: virtual-painter
+dependencies:
+- python=3.9
+- numpy
+- opencv
+- pip
+- pip:
+  - mediapipe
